@@ -10,6 +10,7 @@ Estudante de Engenharia de Software na UMC, focado em arquitetura de sistemas ba
 ### Dados
 
 - [previsao-consumo-estoque](https://github.com/andredx12/previsao-consumo-estoque): análise exploratória e modelo preditivo de consumo de estoque. Python, Pandas, Scikit-learn
+- [boxing-vision](https://github.com/andredx12/boxing-vision): análise de treino de boxe com visão computacional. Python, MediaPipe, Azure
 
 ### IoT
 
