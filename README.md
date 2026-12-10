@@ -13,7 +13,11 @@ Estudante de Engenharia de Software na UMC, focado em arquitetura de sistemas ba
 
 ### IoT
 
-- [tempguard](https://github.com/andredx12/tempguard): monitor de temperatura e umidade com ESP32 e DHT22, com alertas por LED e buzzer. MicroPython
+- [aeroclima-esp32](https://github.com/andredx12/aeroclima-esp32): estação meteorológica com ESP32, MQTT e Node-RED. MicroPython
+- [estufas-iot-esp32](https://github.com/andredx12/estufas-iot-esp32): automação das estufas de alface e repolho de um produtor rural, projeto em grupo com relatório e pitch para o cliente. ESP32, MicroPython, Wokwi
+- [fazenda-inteligente-esp32](https://github.com/andredx12/fazenda-inteligente-esp32): sistema de automação rural com ESP32, simulado no Wokwi. MicroPython
+- [monitor-ambiental-esp32](https://github.com/andredx12/monitor-ambiental-esp32): monitor ambiental com ESP32, DHT22, LEDs, buzzer e display OLED. MicroPython
+- [TempGuard](https://github.com/andredx12/TempGuard): monitor de temperatura e umidade com ESP32 e DHT22, com alertas por LED e buzzer. MicroPython
 
 ### Stack
 
