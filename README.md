@@ -1,21 +1,46 @@
-Estudante de Engenharia de Software na UMC, focado em arquitetura de sistemas backend e engenharia de dados. Trabalho na indústria de coletes balísticos e uso esse contexto para construir sistemas de produção de verdade. Veja meu [portfólio](https://andredx12.github.io/), meu [LinkedIn](https://www.linkedin.com/in/andre-quintino-dev/) ou me mande um [e-mail](mailto:andre_quintino30@hotmail.com).
+<a href="https://andredx12.github.io/"><img src="assets/banner.svg" width="100%" alt="André Quintino, Engenharia de Software focado em back-end e arquitetura de sistemas"></a>
 
-### Sistemas e arquitetura
+<br>
 
-- [blintec](https://github.com/andredx12/blintec): sistema de planejamento e controle de produção para uma fábrica de coletes balísticos, com pedidos, estoque, enfesto e autenticação por papéis. Requisitos, regras de negócio e especificação da API documentados antes do código. Java 21, Spring Boot, PostgreSQL, Flyway, React, Docker
-- [estoque-api](https://github.com/andredx12/estoque-api): API REST de controle de estoque com regra de negócio para alertas de quantidade mínima. Java, Spring Boot
-- [painel-candidaturas](https://github.com/andredx12/painel-candidaturas): painel full-stack para acompanhar candidaturas. Node.js, Express, React
+<img src="assets/01-about.svg" width="100%" alt="01. About me">
 
-### Dados
+Construo APIs e sistemas com Java, Spring Boot e PostgreSQL. Trabalho numa fábrica de coletes balísticos desde 2021, e foi de lá que saiu meu principal projeto: um sistema de planejamento e controle de produção modelado do zero, dos requisitos à arquitetura, antes da primeira linha de código.
 
-- [previsao-consumo-estoque](https://github.com/andredx12/previsao-consumo-estoque): análise exploratória e modelo preditivo de consumo de estoque. Python, Pandas, Scikit-learn
-- [boxing-vision](https://github.com/andredx12/boxing-vision): análise de treino de boxe com visão computacional. Python, MediaPipe, Azure
+<img src="assets/about-facts.svg" width="100%" alt="Formação: Engenharia de Software na UMC. Formatura: julho de 2027. Base: Mogi das Cruzes, SP. Trabalho: indústria de coletes balísticos.">
 
-### IoT
+<br>
 
-- [aeroclima-esp32](https://github.com/andredx12/aeroclima-esp32): estação meteorológica com ESP32, MQTT e Node-RED. MicroPython
-- [estufas-iot-esp32](https://github.com/andredx12/estufas-iot-esp32): automação das estufas de alface e repolho de um produtor rural, projeto em grupo com relatório e pitch para o cliente. ESP32, MQTT, Node-RED
+<img src="assets/02-projects.svg" width="100%" alt="02. Selected projects">
 
-### Stack
+<p>
+  <a href="https://github.com/andredx12/blintec"><img src="assets/project-blintec.svg" width="49%" alt="Sistema de Produção Blintec: planejamento e controle de produção. Java 21, Spring Boot, PostgreSQL, JWT."></a>
+  <a href="https://github.com/carlosvbr/EmprestaCampus"><img src="assets/project-emprestacampus.svg" width="49%" alt="EmprestaCampus: empréstimo de equipamentos com foco em segurança e LGPD. Python, Django, DRF, PostgreSQL."></a>
+</p>
+<p>
+  <a href="https://github.com/andredx12/aeroclima-esp32"><img src="assets/project-aeroclima.svg" width="49%" alt="AeroClima: estação meteorológica com ESP32, MQTT e Node-RED."></a>
+  <a href="https://github.com/andredx12/estufas-iot-esp32"><img src="assets/project-estufas.svg" width="49%" alt="Estufas IoT: controlador de estufas com ESP32 e relés."></a>
+</p>
 
-Java, Spring Boot, C#/.NET, Python, PostgreSQL, React, Docker, Git
+Cada projeto tem uma cena animada no [portfólio](https://andredx12.github.io/#projetos).
+
+<br>
+
+<img src="assets/03-stack.svg" width="100%" alt="03. Technology stack">
+
+<img src="assets/stack.svg" width="100%" alt="Back-end: Java, Spring Boot, C#, Python. Banco de dados: PostgreSQL, SQL, Flyway. APIs e segurança: REST, JWT, controle de acesso. Front-end: React, TypeScript, Tailwind CSS. Ferramentas: Docker, Git, GitHub.">
+
+<br>
+
+<img src="assets/04-contact.svg" width="100%" alt="04. Contact">
+
+Procuro estágio em back-end, de manhã ou à tarde. Presencial ou híbrido em Mogi das Cruzes, Suzano e São Paulo. Em outras cidades, remoto.
+
+<p>
+  <a href="https://andredx12.github.io/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/andre-quintino-dev/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:andre_quintino30@hotmail.com"><img src="assets/btn-email.svg" height="44" alt="E-mail"></a>
+</p>
+
+<br>
+
+<img src="assets/footer.svg" width="100%" alt="André Quintino, andredx12.github.io">
