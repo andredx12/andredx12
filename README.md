@@ -4,7 +4,7 @@
 
 <img src="assets/01-about.svg" width="100%" alt="01. About me">
 
-Construo APIs e sistemas com Java, Spring Boot e PostgreSQL. Trabalho numa fábrica de coletes balísticos desde 2021, e foi de lá que saiu meu principal projeto: um sistema de planejamento e controle de produção modelado do zero, dos requisitos à arquitetura, antes da primeira linha de código.
+Construo pipelines de dados com Python, SQL e PostgreSQL. Meu principal projeto de dados é o Brazil Fuel Data Pipeline: um ETL com arquitetura medalhão que processa 1,7 milhão de preços de combustíveis da ANP, com modelo estrela em DuckDB e análises publicadas no [Kaggle](https://www.kaggle.com/code/andeklekkdk/brazil-fuel-data-pipeline). Trabalho numa fábrica de coletes balísticos desde 2021, e de lá também saiu um sistema de planejamento e controle de produção com Java, Spring Boot e PostgreSQL.
 
 <img src="assets/about-facts.svg" width="100%" alt="Formação: Engenharia de Software na UMC. Formatura: julho de 2027. Base: Mogi das Cruzes, SP. Trabalho: indústria de coletes balísticos.">
 
@@ -35,7 +35,7 @@ Mais detalhes no [portfólio](https://andredx12.github.io/#projetos).
 
 <img src="assets/04-contact.svg" width="100%" alt="04. Contact">
 
-Procuro estágio em back-end, de manhã ou à tarde. Presencial ou híbrido em Mogi das Cruzes, Suzano e São Paulo. Em outras cidades, remoto.
+Procuro estágio em Engenharia de Dados, Análise de Dados ou Cloud, de manhã ou à tarde. Presencial ou híbrido em Mogi das Cruzes, Suzano e São Paulo. Em outras cidades, remoto.
 
 <p>
   <a href="https://andredx12.github.io/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfólio"></a>
