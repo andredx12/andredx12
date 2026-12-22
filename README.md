@@ -13,15 +13,17 @@ Construo APIs e sistemas com Java, Spring Boot e PostgreSQL. Trabalho numa fábr
 <img src="assets/02-projects.svg" width="100%" alt="02. Selected projects">
 
 <p>
+  <a href="https://github.com/andredx12/brazil-fuel-data-pipeline"><img src="assets/project-fuel-pipeline.svg" width="49%" alt="Brazil Fuel Data Pipeline: ETL com 1,7 milhão de preços de combustíveis da ANP, camadas raw, silver e gold e modelo estrela. Python, Pandas, DuckDB, SQL, Parquet."></a>
+  <a href="https://github.com/andredx12/previsao-consumo-estoque"><img src="assets/project-previsao-estoque.svg" width="49%" alt="Previsão de Consumo de Estoque: análise exploratória e regressão linear com dados sintéticos. Python, pandas, scikit-learn, Jupyter."></a>
+</p>
+<p>
   <a href="https://github.com/andredx12/blintec"><img src="assets/project-blintec.svg" width="49%" alt="Sistema de Produção Blintec: planejamento e controle de produção. Java 21, Spring Boot, PostgreSQL, JWT."></a>
   <a href="https://github.com/carlosvbr/EmprestaCampus"><img src="assets/project-emprestacampus.svg" width="49%" alt="EmprestaCampus: empréstimo de equipamentos com foco em segurança e LGPD. Python, Django, DRF, PostgreSQL."></a>
 </p>
-<p>
-  <a href="https://github.com/andredx12/aeroclima-esp32"><img src="assets/project-aeroclima.svg" width="49%" alt="AeroClima: estação meteorológica com ESP32, MQTT e Node-RED."></a>
-  <a href="https://github.com/andredx12/estufas-iot-esp32"><img src="assets/project-estufas.svg" width="49%" alt="Estufas IoT: controlador de estufas com ESP32 e relés."></a>
-</p>
 
-Cada projeto tem uma cena animada no [portfólio](https://andredx12.github.io/#projetos).
+Também fiz projetos de IoT com coleta de dados de sensores: [AeroClima](https://github.com/andredx12/aeroclima-esp32) e [Estufas IoT](https://github.com/andredx12/estufas-iot-esp32).
+
+Mais detalhes no [portfólio](https://andredx12.github.io/#projetos).
 
 <br>
 
