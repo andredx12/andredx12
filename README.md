@@ -1,4 +1,4 @@
-<a href="https://andredx12.github.io/"><img src="assets/banner.svg" width="100%" alt="André Quintino, Engenharia de Software focado em back-end e arquitetura de sistemas"></a>
+<a href="https://andredx12.github.io/"><img src="assets/banner.svg" width="100%" alt="André Quintino, Engenharia de Software focado em engenharia e análise de dados"></a>
 
 <br>
 
@@ -29,7 +29,7 @@ Mais detalhes no [portfólio](https://andredx12.github.io/#projetos).
 
 <img src="assets/03-stack.svg" width="100%" alt="03. Technology stack">
 
-<img src="assets/stack.svg" width="100%" alt="Back-end: Java, Spring Boot, C#, Python. Banco de dados: PostgreSQL, SQL, Flyway. APIs e segurança: REST, JWT, controle de acesso. Front-end: React, TypeScript, Tailwind CSS. Ferramentas: Docker, Git, GitHub.">
+<img src="assets/stack.svg" width="100%" alt="Dados: Python, Pandas, SQL, ETL. Banco de dados: PostgreSQL, DuckDB, Parquet. Infraestrutura: Docker, Linux, GitHub Actions. Back-end: Java, Spring Boot, C#, Django. Ferramentas: Git, GitHub, Jupyter, Kaggle.">
 
 <br>
 
